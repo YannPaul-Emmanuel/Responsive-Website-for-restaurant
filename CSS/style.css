@@ -1,0 +1,350 @@
+
+
+:root {
+    --primary-color: #D4AF37;
+    --secondary-color: #FFD700;
+    --accent-color: #D4AF37;
+    --light-bg: #F5F1E8;
+    --dark-text: #2C2C2C;
+    --bs-primary: #D4AF37;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-text);
+}
+
+/* Nav bar */
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: #2C2C2C !important;
+}
+
+.navbar-brand {
+    color: var(--secondary-color) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-left: 20px;
+    font-weight: 500;
+    color: var(--secondary-color) !important;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Section Hero */
+
+.hero-section {
+    height: 600px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('') center/cover;
+    position: relative;
+    overflow: hidden;
+    margin-top: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    color: white;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    color: white;
+}
+
+.hero-content .btn {
+    background-color: var(--primary-color) !important;
+    border: none !important;
+    padding: 15px 40px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #2C2C2C !important;
+}
+
+.hero-content .btn:hover {
+    background-color: var(--secondary-color) !important;
+    color: #2C2C2C !important;
+}
+
+/* Section Menu */
+
+#menu {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+#menu h2 {
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 20px;
+}
+
+#menu h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+.menu-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card:hover {
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+}
+
+.menu-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.menu-card .card-title {
+    color: var(--primary-color);
+}
+
+.menu-card .badge {
+    background-color: var(--primary-color) !important;
+    color: #2C2C2C !important;
+}
+
+.menu-card .btn {
+    background-color: var(--primary-color) !important;
+    border: none !important;
+    color: #2C2C2C !important;
+}
+
+.menu-card .btn:hover {
+    background-color: var(--secondary-color) !important;
+    color: #2C2C2C !important;
+}
+
+/* Section à propos */
+
+#about {
+    padding: 80px 0;
+    background: white;
+}
+
+#about h2 {
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 20px;
+}
+
+#about h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 80px;
+    height: 4px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+#about img {
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#about p {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+#about .btn {
+    background-color: var(--primary-color) !important;
+    border: none !important;
+    color: #2C2C2C !important;
+    font-weight: 600;
+}
+
+#about .btn:hover {
+    background-color: var(--secondary-color) !important;
+    color: #2C2C2C !important;
+}
+
+/* Section contact */
+
+#contact {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+#contact h2 {
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 20px;
+}
+
+#contact h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--primary-color);
+    border-radius: 2px;
+}
+
+.contact-form {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .form-label {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.contact-form .form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25) !important;
+}
+
+.contact-form .btn {
+    background-color: var(--primary-color) !important;
+    border: none !important;
+    color: #2C2C2C !important;
+    font-weight: 600;
+}
+
+.contact-form .btn:hover {
+    background-color: var(--secondary-color) !important;
+    color: #2C2C2C !important;
+}
+
+#contact .fa-2x {
+    color: var(--primary-color);
+}
+
+/* Le Footer */
+
+footer {
+    background-color: #2C2C2C !important;
+    border-top: 4px solid var(--primary-color);
+}
+
+footer a {
+    color: var(--secondary-color) !important;
+}
+
+footer a:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .hero-section {
+        height: 400px;
+        margin-top: 56px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .menu-card {
+        margin-bottom: 20px;
+    }
+
+    #about .row {
+        flex-direction: column-reverse;
+    }
+
+    #about img {
+        margin-top: 30px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .hero-content .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    #menu h2,
+    #about h2,
+    #contact h2 {
+        font-size: 1.8rem;
+    }
+
+    #contact .col-md-4 {
+        margin-bottom: 30px;
+    }
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility */
+
+.btn:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+a:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yann Paul-Emmanuel Sweets - Restaurant Gastronomique</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="CSS/style.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Nav Bar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#home">
+                <i class="fas fa-utensils"></i> Yann Paul-Emmanuel Sweets
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+
+    <section id="home" class="hero-section d-flex align-items-center justify-content-center position-relative overflow-hidden">
+        <img src="Images/Plat Hero.png" alt="Restaurant Yann Paul-Emmanuel Sweets" class="position-absolute w-100 h-100" style="object-fit: cover; top: 0; left: 0;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-center text-white position-relative z-3">
+            <h1 class="display-3 fw-bold mb-3">Bienvenue à Yann Paul-Emmanuel Sweets</h1>
+            <p class="lead mb-4">Découvrez les saveurs authentiques de la cuisine gastronomique</p>
+            <a href="#menu" class="btn btn-primary btn-lg">Explorer notre menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5 text-center">
+                <div class="col-12">
+                    <h2 class="display-5 fw-bold mb-2">Notre menu spécial</h2>
+                    <p class="text-muted">Nos plats les plus délicieux, préparés avec les meilleurs ingrédients</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Menu Item 1 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 1.jpg" class="card-img-top" alt="Steak Premium">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Steak Premium</h5>
+                            <p class="card-text text-muted">Viande de haute qualité grillée à la perfection avec légumes de saison</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 14560 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 2.jpg" class="card-img-top" alt="Pâtes Fraîches">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Pâtes fraîches</h5>
+                            <p class="card-text text-muted">Pâtes artisanales avec sauce tomate maison et basilic frais</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 9360 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 3.jpg" class="card-img-top" alt="Poisson Grillé">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Poisson grillé</h5>
+                            <p class="card-text text-muted">Poisson frais du jour grillé avec herbes aromatiques</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 13520 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 4.jpg" class="card-img-top" alt="Risotto">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Risotto aux champignons</h5>
+                            <p class="card-text text-muted">Riz arborio crémeux avec champignons sauvages et parmesan</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 11440 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 5.jpg" class="card-img-top" alt="Salade">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Salade gourmande</h5>
+                            <p class="card-text text-muted">Laitue fraîche, tomates, fromage et vinaigrette maison</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 7280 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm menu-card">
+                        <img src="Images/Item 6.jpg" class="card-img-top" alt="Dessert">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Chocolat noir intense</h5>
+                            <p class="card-text text-muted">Mousse au chocolat noir avec coulis de framboise</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-danger">Prix: 6240 FCFA</span>
+                                <button class="btn btn-sm btn-primary">Commander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section à propos -->
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <img src="Images/Restau Y P-E Sweets.png" alt="Restaurant" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="display-5 fw-bold mb-4">À Propos de nous</h2>
+                    <p class="lead mb-3">
+                        Bienvenue dans notre restaurant, un lieu où la passion pour la cuisine rencontre l'excellence du service.
+                    </p>
+                    <p class="mb-3">
+                        Depuis plus de 15 ans, nous nous engageons à offrir une expérience culinaire inoubliable à nos clients. 
+                        Nos chefs talentueux sélectionnent les meilleurs ingrédients locaux et internationaux pour créer des plats savoureux.
+                    </p>
+                    <p class="mb-3">
+                        Notre équipe dévouée assure un service impeccable dans une atmosphère chaleureuse et accueillante. 
+                        Que vous veniez célébrer un événement spécial ou simplement vous détendre, Le Saveur est votre destination parfaite.
+                    </p>
+                    <a href="#contact" class="btn btn-primary btn-lg">Réserver une Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section contacts -->
+
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5 text-center">
+                <div class="col-12">
+                    <h2 class="display-5 fw-bold mb-2">Nous contacter</h2>
+                    <p class="text-muted">Envoyez-nous un message et nous vous répondrons dans les plus brefs délais</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <form class="contact-form" id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse E-mail</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">Envoyer le message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+
+            <div class="row mt-5 pt-5 border-top">
+                <div class="col-md-4 text-center mb-4">
+                    <i class="fas fa-map-marker-alt text-primary fa-2x mb-3"></i>
+                    <h5>Adresse</h5>
+                    <p>Perles grises<br>Côte d'Ivoire</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <i class="fas fa-phone text-primary fa-2x mb-3"></i>
+                    <h5>Téléphone</h5>
+                    <p>+225 01 42 44 42 97<br>Lun-Dim: 11h-23h</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <i class="fas fa-envelope text-primary fa-2x mb-3"></i>
+                    <h5>E-mail</h5>
+                    <p>info@yannpaulemmanuel.ci<br>reservations@yannpaulemmanuel.ci</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Le footer -->
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2026 Yann Paul-Emmanuel Sweets - Tous droits réservés</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
